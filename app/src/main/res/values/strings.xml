@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">LoanCalculator</string>
+    <string name="loan_amount_label">How much ?</string>
+    <string name="loan_period_label">How long ?</string>
+    <string name="loan_days_format">%1$d days</string>
+    <string name="loan_interest_rate_label">Interest rate</string>
+    <string name="loan_total_repayment_label">Total to return</string>
+    <string name="loan_due_date_label">Due date</string>
+    <string name="loan_amount_currency_format">₦%1$s</string>
+    <string name="loan_submit">Get money</string>
+    <string name="loan_agreement">I have read and agree to the following</string>
+    <string name="loan_promo_code">Promo code</string>
+    <string name="loan_apply">Apply</string>
+    <string name="loan_invalid_params">Please check loan parameters</string>
+    <string name="loan_submit_success">Application sent</string>
+    <string name="loan_submit_error">Failed to send application</string>
+    <string name="loan_amount_to_return">The amount to return:</string>
+    <string name="loan_term">Loan term:</string>
+    <string name="loan_term_for_days">for %1$d days</string>
+    <string name="loan_until_date">Until</string>
+    <string name="loan_inclusive">inclusive</string>
+    <string name="loan_includes">Includes:</string>
+    <string name="loan_interest">Interest:</string>
+    <string name="loan_commissions">Commissions:</string>
+    <string name="loan_including_vat">(Including VAT)</string>
+    <string name="loan_excluding_vat">(Excluding VAT)</string>
+</resources>
